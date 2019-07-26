@@ -2,7 +2,7 @@
 
 Jaspy supports automatic discovery via LLDP & CDP. All you need to do is to run the discovery python script. The example execution is performed using `yourCommunity` community, `event.fi` search domain and starts at `event-gw1.event.fi`. Execute `jaspy-discover -h` for help. 
 
-```shell
+```
 ~# jaspy-discover -c yourCommunity -r event-gw1.event.fi -d event.fi
 2019-07-26 19:43:57,274 INFO     discover     discovery in progress for: ['event-gw1.event.fi']
 2019-07-26 19:43:58,275 INFO     discover     discovery in progress for: ['event-gw1.event.fi']

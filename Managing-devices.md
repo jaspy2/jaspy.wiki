@@ -41,3 +41,7 @@ The automatic discovery finds devices `event-gw1`, `event-gw2`, `rkh51-sw1`, `ev
 It is recommended to run `jaspy-discover` with `-S` parameter after the network is in a "stable" state and no alterations are supposed to happen. **Without the `-S` parameter the discovery process will clear ANY previously discovered links it does not discover during the run!**
 
 You can run `jaspy-discover` continously or at intervals, whichever suits you best.
+
+### Manually listing/adding/removing devices
+
+See `jaspy-devices` command
